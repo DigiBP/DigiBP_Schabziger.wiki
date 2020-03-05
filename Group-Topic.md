@@ -3,11 +3,17 @@
 The success of the company depends on recruitment of the high performing candidates. Employee recruitmentinacompanyisastrategicandthereforeimportantprocess.Employeerecruitmentpro-cess involves following steps:
 
 1.Defining and advertising ofjobs
+
 2.Identifying the potential candidates forinterviews
+
 3.Interviewprocess
+
 4.Candidate evaluation andselection
+
 5.Hiring and contractnegotiation
+
 6.On-boarding
+
 
 Each of the steps contains certain activities / tasks or sub process. These can be structured as well as unstructured.
 
