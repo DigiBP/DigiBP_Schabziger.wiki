@@ -6,6 +6,7 @@ Description of the use case --> **Employee recruitment in a company (details in 
 
 
 Process modelling(AS-IS) --> Process high level (till 12.02.2020)
+
 Identificationof digitalisation aspects (AS-IS –TO-BE) (till 12.02.2020)
 
 
