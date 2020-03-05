@@ -19,8 +19,11 @@ Each of the steps contains certain activities / tasks or sub process. These can 
 
 Examples:
 1.Structured activities can be calling a candidate for asking specificinformation.
+
 2.Unstructured activities can be contract negotiation process where many rounds of negotiation can take place before hiring isdone.
 
 Many of these activities need lot of collaboration and decision-making. For example:
+
 1.Evaluation and selection of right candidate for a particular jobetc.
+
 2.Discussion and rounds of meetings among company stakeholders before an important candi-date ishired
