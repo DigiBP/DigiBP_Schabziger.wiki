@@ -10,6 +10,16 @@ Including two steps,
 In this process HR is creating the invitation and sent the finished email to the candidate. 
 
 ## Advertise job
+
+Including two steps
+
+-> Prepare the job annoucement (Human Task)<br/>
+->Publish Job annoucement on platform (Human Task)<br/>
+
+In this process, the HR employee writes the job annoucement, including a description of the job attributes and expected qualifications for candidates. Once the job annoucement is ready, the HR employee publishes it on already selected job platforms (e.g. jobs.ch) and other digital media (social media networks).
+
+The process ends with the end-event "Job is advertised".
+
 ## Screen application
 
 Including four steps
