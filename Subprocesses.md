@@ -42,7 +42,7 @@ And four Gateways<br/>
 
 Including five steps
 
--> Negotiate with employee on terms of contract<br/>
+-> Negotiate with employee on terms of contract (Human Task)<br/>
 -> Gather documents necessary for hiring with candidate<br/>
 -> Execute hiring process <br/>
 -> Prepare offical contract<br/>
@@ -54,3 +54,9 @@ And two Gateways<br/>
 -After the task: "Gather documents necessary for hiring with candidate", If all necessary documents are available, then it goes to the following task. Else, it goes back to the the task "Gather documents necessary for hiring with candidate".
 
 ## Do onboarding
+
+Including three steps
+
+-> Greet new employee (Human Task)<br/>
+-> Present to manager <br/>
+-> Do training <br/>
