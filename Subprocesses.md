@@ -39,4 +39,18 @@ And four Gateways<br/>
 -> After the task: "Discuss application with head of HR", If the candidate is selected for an interview, then the process ends with the end-event "Candidate is selected for interview", else the process is ended with the end-event "application rejected" and a rejection of the application.
 
 ## Hiring and contract negotiation
+
+Including five steps
+
+-> Negotiate with employee on terms of contract<br/>
+-> Gather documents necessary for hiring with candidate<br/>
+-> Execute hiring process <br/>
+-> Prepare offical contract<br/>
+-> Send contract to future employee<br/>
+
+And two Gateways<br/>
+-After the task: "Negotiate with employee on terms of contract", If an agreement is found, then it goes to the following task. Else, it goes back to the the task "Negotiate with employee on terms of contract".
+
+-After the task: "Gather documents necessary for hiring with candidate", If all necessary documents are available, then it goes to the following task. Else, it goes back to the the task "Gather documents necessary for hiring with candidate".
+
 ## Do onboarding
