@@ -3,16 +3,16 @@
 [1. Description](https://github.com/DigiBP/DigiBP_Schabziger/wiki/_new#description)<br/>
 [2. Flow](https://github.com/DigiBP/DigiBP_Schabziger/wiki/_new#flow)<br/>
 [3. Subprocesses](https://github.com/DigiBP/DigiBP_Schabziger/wiki/_new#subprocesses)
->[3.1 Define Job Description](https://github.com/DigiBP/DigiBP_Schabziger/wiki/_new#define-job-description)<br/>
->[3.2 Advertise Job](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#advertise-job)<br/>
->[3.3 Receive Application]<br/>
->[3.4 Screen Application](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#screen-application)<br/>
->[3.5 Send Invitation]<br/>
->[3.6 Conduct Interview]<br/>
->[3.7 Evaluate Canditate]<br/>
->[3.8.1 Hiring and Contract](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#hiring-and-contract-negotiation)<br/>
->[3.8.2 Sent rejection notification]<br/>
->[3.9 Do Onboarding]
+>[3.1 Define Job Description](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#31-define-job-description)<br/>
+>[3.2 Advertise Job](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#32-advertise-job)<br/>
+>[3.3 Receive Application](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#33-receive-application)<br/>
+>[3.4 Screen Application](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#34-screen-application)<br/>
+>[3.5 Send Invitation](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#35-send-interview-invitation)<br/>
+>[3.6 Conduct Interview](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#36-conduct-interview)<br/>
+>[3.7 Evaluate Canditate](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#37-evaluate-candidate)<br/>
+>[3.8.1 Hiring and Contract](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#381-hiring-and-contract-negotiation)<br/>
+>[3.8.2 Sent rejection notification](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#382-send-notification-for-rejection)<br/>
+>[3.9 Do Onboarding](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#39-do-on-boarding)
 ## 1 Description
 
 This project is regarding the process of recruitment. From defining a job description to the effective onboarding. 
