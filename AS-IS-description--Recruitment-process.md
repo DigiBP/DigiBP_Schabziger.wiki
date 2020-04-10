@@ -3,21 +3,23 @@
 [1. Description](https://github.com/DigiBP/DigiBP_Schabziger/wiki/_new#description)<br/>
 [2. Flow](https://github.com/DigiBP/DigiBP_Schabziger/wiki/_new#flow)<br/>
 [3. Subprocesses](https://github.com/DigiBP/DigiBP_Schabziger/wiki/_new#subprocesses)
->[3.1 Define Job Description](https://github.com/DigiBP/DigiBP_Schabziger/wiki/_new#define-job-description)
->[3.1 Define Job Description]
->[3.1 Define Job Description]
->[3.1 Define Job Description]
->[3.1 Define Job Description]
->[3.1 Define Job Description]
->[3.1 Define Job Description]
->[3.1 Define Job Description]
-## Description
+>[3.1 Define Job Description](https://github.com/DigiBP/DigiBP_Schabziger/wiki/_new#define-job-description)<br/>
+>[3.2 Advertise Job](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#advertise-job)<br/>
+>[3.3 Receive Application]<br/>
+>[3.4 Screen Application](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#screen-application)<br/>
+>[3.5 Send Invitation]<br/>
+>[3.6 Conduct Interview]<br/>
+>[3.7 Evaluate Canditate]<br/>
+>[3.8.1 Hiring and Contract](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#hiring-and-contract-negotiation)<br/>
+>[3.8.2 Sent rejection notification]<br/>
+>[3.9 Do Onboarding]
+## 1 Description
 
 This project is regarding the process of recruitment. From defining a job description to the effective onboarding. 
 
 This Process is split up in 10 subprocesses and 3 gateways. 
 
-## Flow
+## 2 Flow
 
 After a new job position is created or an existing is getting reopened, HR as department has to do several tasks until a new employee will be hired. 
 
@@ -38,14 +40,14 @@ After some negotiations the contract has to be approved by both sides otherwise 
 As soon as both sides have singed the contract the onboarding starts. 
 
 
-## Subprocesses
-### Define job description
+## 3 Subprocesses
+### 3.1 Define job description
 
 Including four steps, 
 
 After defining the requirements together with the requesting departments, HR is creating a first draft of the job description. The draft is getting adjusted according to a review of the department, and at last the description is getting provided. 
 
-### Advertise job
+### 3.2 Advertise job
 
 Including two steps
 
@@ -55,8 +57,16 @@ Including two steps
 In this process, the HR employee writes the job announcement, including a description of the job attributes and expected qualifications for candidates. Once the job announcement is ready, the HR employee publishes it on already selected job platforms (e.g. jobs.ch) and other digital media (social media networks).
 
 The process ends with the end-event "Job is advertised".
+### 3.3 Receive application
 
-## Screen application
+Including two steps
+
+-> Check for sender adress
+->send receipt conformation 
+
+This subprocess is receiving the applications and informing the sender that their applications has been receipt. 
+
+### 3.4 Screen application
 
 Including four steps
 
@@ -74,7 +84,41 @@ And four Gateways<br/>
 
 -> After the task: "Discuss application with head of HR", If the candidate is selected for an interview, then the process ends with the end-event "Candidate is selected for interview", else the process is ended with the end-event "application rejected" and a rejection of the application.
 
-### Hiring and contract negotiation
+### 3.5 Send interview invitation
+
+Including two steps, 
+
+-> create email for interview invitation ( Human Task ) 
+-> Send invitation (Human Task) 
+
+In this process HR is creating the invitation and sent the finished email to the candidate. 
+### 3.6 Conduct Interview
+
+Including 5 steps, 
+
+
+-> do the Introduction
+-> sell the job & company
+-> ask questions to the applicant
+-> describe next steps
+-> close Interview
+
+
+### 3.7 Evaluate Candidate
+
+Including 7 steps, 
+
+-> Ask for work experience
+-> Ask for specific technical skills
+-> Ask for ability to work in teams
+-> Ask for Leadership quality
+-> Ask about critical thinking and problem solving
+-> Ask for Communication skills
+
+This Subprocess try to get answers to job and company related questions. 
+With those information an evaluation of the candidate is possible . 
+
+### 3.8.1 Hiring and contract negotiation
 
 Including five steps
 
@@ -88,5 +132,16 @@ And two Gateways<br/>
 -After the task: "Negotiate with employee on terms of contract", If an agreement is found, then it goes to the following task. Else, it goes back to the the task "Negotiate with employee on terms of contract".
 
 -After the task: "Gather documents necessary for hiring with candidate", If all necessary documents are available, then it goes to the following task. Else, it goes back to the the task "Gather documents necessary for hiring with candidate".
+### 3.8.2 Send notification for rejection
 
-## Gateways
+In this subprocess an already evaluated candidate get rejected because of further criteria
+
+### 3.9 Do on-boarding
+
+Including three steps
+
+-> Greet new employee (Human Task)<br/>
+-> Present to manager <br/>
+-> Do training <br/>
+
+## 4 Gateways
