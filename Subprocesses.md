@@ -1,4 +1,9 @@
 # Subprocesses
+## Define job description
+
+Including four steps, 
+
+After defining the requirements together with the requesting departments, HR is creating a first draft of the job description. The draft is getting adjusted according to a review of the department, and at last the description is getting provided. 
 
 ## Send interview invitation
 
