@@ -11,7 +11,7 @@
 >[3.6 Conduct Interview](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#36-conduct-interview)<br/>
 >[3.7 Evaluate Canditate](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#37-evaluate-candidate)<br/>
 >[3.8.1 Hiring and Contract](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#381-hiring-and-contract-negotiation)<br/>
->[3.8.2 Sent rejection notification](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#382-send-notification-for-rejection)<br/>
+>[3.8.2 Send rejection notification](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#382-send-notification-for-rejection)<br/>
 >[3.9 Do Onboarding](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#39-do-on-boarding)
 ## 1 Description
 
