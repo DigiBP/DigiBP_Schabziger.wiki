@@ -15,11 +15,13 @@
 >[3.9 Do Onboarding](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#39-do-on-boarding)
 ## 1 Description
 
+
 This project is regarding the process of recruitment. From defining a job description to the effective onboarding. 
 
 This Process is split up in 10 subprocesses and 3 gateways. 
 
-## 2 Flow
+[back to index](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#recruitment-process)
+## 2 Flow 
 
 After a new job position is created or an existing is getting reopened, HR as department has to do several tasks until a new employee will be hired. 
 
@@ -39,14 +41,14 @@ After some negotiations the contract has to be approved by both sides otherwise 
 
 As soon as both sides have singed the contract the onboarding starts. 
 
-
+[back to index](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#recruitment-process)
 ## 3 Subprocesses
 ### 3.1 Define job description
 
 Including four steps, 
 
 After defining the requirements together with the requesting departments, HR is creating a first draft of the job description. The draft is getting adjusted according to a review of the department, and at last the description is getting provided. 
-
+[back to index](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#recruitment-process)
 ### 3.2 Advertise job
 
 Including two steps
@@ -57,6 +59,7 @@ Including two steps
 In this process, the HR employee writes the job announcement, including a description of the job attributes and expected qualifications for candidates. Once the job announcement is ready, the HR employee publishes it on already selected job platforms (e.g. jobs.ch) and other digital media (social media networks).
 
 The process ends with the end-event "Job is advertised".
+[back to index](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#recruitment-process)
 ### 3.3 Receive application
 
 Including two steps
@@ -65,7 +68,7 @@ Including two steps
 ->send receipt conformation 
 
 This subprocess is receiving the applications and informing the sender that their applications has been receipt. 
-
+[back to index](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#recruitment-process)
 ### 3.4 Screen application
 
 Including four steps
@@ -83,7 +86,7 @@ And four Gateways<br/>
 -> After the task: "Screen CV for Experience in a similar position", If expectations of work experience in a similar position are met, then it goes to the following task, else the process is ended with the end-event "application rejected" and a rejection of the application.
 
 -> After the task: "Discuss application with head of HR", If the candidate is selected for an interview, then the process ends with the end-event "Candidate is selected for interview", else the process is ended with the end-event "application rejected" and a rejection of the application.
-
+[back to index](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#recruitment-process)
 ### 3.5 Send interview invitation
 
 Including two steps, 
@@ -117,7 +120,7 @@ Including 7 steps,
 
 This Subprocess try to get answers to job and company related questions. 
 With those information an evaluation of the candidate is possible . 
-
+[back to index](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#recruitment-process)
 ### 3.8.1 Hiring and contract negotiation
 
 Including five steps
@@ -132,10 +135,11 @@ And two Gateways<br/>
 -After the task: "Negotiate with employee on terms of contract", If an agreement is found, then it goes to the following task. Else, it goes back to the the task "Negotiate with employee on terms of contract".
 
 -After the task: "Gather documents necessary for hiring with candidate", If all necessary documents are available, then it goes to the following task. Else, it goes back to the the task "Gather documents necessary for hiring with candidate".
+[back to index](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#recruitment-process)
 ### 3.8.2 Send notification for rejection
 
 In this subprocess an already evaluated candidate get rejected because of further criteria
-
+[back to index](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#recruitment-process)
 ### 3.9 Do on-boarding
 
 Including three steps
@@ -143,5 +147,6 @@ Including three steps
 -> Greet new employee (Human Task)<br/>
 -> Present to manager <br/>
 -> Do training <br/>
-
+[back to index](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#recruitment-process)
 ## 4 Gateways
+[back to index](https://github.com/DigiBP/DigiBP_Schabziger/wiki/AS-IS-description--Recruitment-process#recruitment-process)
