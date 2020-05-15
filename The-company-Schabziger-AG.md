@@ -6,5 +6,5 @@ However, the fine milk from Zurich is also used to make other products, which ar
 
 As a relatively small milk manufactory in the Glarus region, we endeavour to process the milk that the Glarus dairy farmers deliver to us daily into unique and tasty products. You will find customers and enthusiasts throughout Switzerland, but also abroad, who appreciate our exclusive specialities made from Glarus mountain milk. We simply make more out of milk.
 
-Team## 
+Team
 The Schabziger AG team consists of the management, administration, human resources, accounting, marketing, sales, quality management, quality assurance, laboratory & purchasing, production, management and delivery service
