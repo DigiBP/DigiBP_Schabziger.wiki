@@ -1,4 +1,4 @@
-# The company Schabziger AG
+The company Schabziger AG
 
 More from milk - this is what Schabzinger AG has written in its diary. The legendary, spicy Schabziger Stöckli and other traditional products, with the typical taste of ripened Ziger and green Zigerklee, have been produced for decades according to traditional recipes. Even today there is still a lot of manual work in the products, which are produced worldwide only in Zurich.
 
