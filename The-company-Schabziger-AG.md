@@ -8,11 +8,11 @@ As a relatively small milk manufactory in the Glarus region, we endeavour to pro
 
 ## **Team**
 The Schabziger AG team consists of 
-> the management
-> administration & accounting department
-> human resources department
-> marketing & sales department
-> quality management & quality assurance department
-> laboratory & purchasing department
-> production department
-> delivery service department
+-> the management
+-> administration & accounting department
+-> human resources department
+-> marketing & sales department
+-> quality management & quality assurance department
+-> laboratory & purchasing department
+-> production department
+-> delivery service department
