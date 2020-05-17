@@ -1,5 +1,5 @@
-For any questions please do not hesitate to contact us - we are here for you.
+_For any questions please do not hesitate to contact us - we are here for you._
 
-Maximilian, Franck & Liliana Team Schabziger
+_Maximilian, Franck & Liliana Team Schabziger_
 
-This Project Team is part of the module Digitalization of Business Processes.
+_This Project Team is part of the module Digitalization of Business Processes._
