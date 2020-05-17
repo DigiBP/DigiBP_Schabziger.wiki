@@ -2,7 +2,7 @@ Welcome to the Wiki of DigiBP_Schabziger! In the following the optimization of t
 
 ## Selected process
 
-Our team has opted for the recruitment process of employees at Schabziger AG, because the success of the company depends on the high performing employees. The recruitment process is therefore a strategic and therefore important process.
+Our team has opted for the recruitment process of employees at Schabziger AG, because the success of the company depends on the high performing employees. The recruitment process is a strategic and important process.
 
 
 ## Problem description
