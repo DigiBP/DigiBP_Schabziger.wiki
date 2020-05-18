@@ -9,13 +9,14 @@ Our team has chosen the recruitment process for employees at Schabziger AG, beca
 
 ## Problem description
 
-* Schabziger AG has not yet succeeded in simplifying and automating the current recruitment process to save time and money. 
-* A bad hire can cause a significant loss in revenue, productivity and cause problems with employee morale and client relations. 
 * In order to catch top candidates, Schabziger AG must hire quickly. How quickly? According to ERE Medis research, top candidates only remain available on the job market for 10 days. Schaziger AG, however, needs between 1 and 4 months to fill a new position. 
+* A bad hire can cause a significant loss in revenue, productivity and cause problems with employee morale and client relations. 
+* Schabziger AG has not yet succeeded in simplifying and automating the current recruitment process to save time and money. 
 
 
 ## Goal
 Due to limited resources, Schabziger AG has launched a company-wide initiative for process automation and digitization with the aim of automating and further digitizing important business processes. After a thorough internal analysis, the CEO of Schabziger AG decided to launch the first transformation project by automating the recruitment process. For this challenging project, a dedicated project team was put together. Which is presented in [chapter 2](https://github.com/DigiBP/DigiBP_Schabziger/wiki/2.-Project-Management).
 
-The overall project goal is to create an efficient recruiting process within Schabziger AG: The project aims to ensure that the recruitment team can communicate quickly, evaluate candidates easily and know what is going on at every stage of the process. 
+The overall project goal is to create an efficient recruiting process within Schabziger AG:
+* The project aims to ensure that the recruitment team can communicate quickly, evaluate candidates easily and know what is going on at every stage of the process. 
 > 
