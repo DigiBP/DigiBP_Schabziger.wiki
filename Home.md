@@ -15,8 +15,18 @@ Our team has chosen the recruitment process for employees at Schabziger AG, beca
 
 
 ## Goal
-Due to limited resources, Schabziger AG has launched a company-wide initiative for process automation and digitization with the aim of automating and further digitizing important business processes. After a thorough internal analysis, the CEO of Schabziger AG decided to launch the first transformation project by automating the recruitment process. For this challenging project, a dedicated project team was put together. Which is presented in [chapter 2](https://github.com/DigiBP/DigiBP_Schabziger/wiki/2.-Project-Management).
+Due to limited resources, Schabziger AG has launched a company-wide initiative for process automation and digitization with the aim of automating and further digitizing important business processes. After a thorough internal analysis, the CEO of Schabziger AG decided to launch the first transformation project by automating the recruitment process. 
 
 The overall project goal is to create an efficient recruiting process within Schabziger AG:
 * The project aims to ensure that the recruitment team can communicate quickly, evaluate candidates easily and know what is going on at every stage of the process. 
+
+## Project Team
+
+For this challenging project, a dedicated project team was put together. 
+
+The team - and at the same time the authors of this wiki page - are:
+
+![Project team](https://github.com/DigiBP/DigiBP_Schabziger/blob/master/Project%20Team.png)
+
 > 
+
