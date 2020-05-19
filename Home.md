@@ -6,6 +6,9 @@ Welcome to the Wiki of DigiBP_Schabziger! In the following the optimization of t
 
 Our team has chosen the recruitment process for employees at Schabziger AG, because the success of the company depends on its high-performing employees. It is very important for Schabziger AG to employ the right people in the organisation. To achieve this goal, a good recruitment process is required. The recruitment process must be both cost and time efficient, as the recruitment and training itself can be very costly and time-consuming. 
 
+## Use case scenario
+
+bla bla
 
 ## Problem description
 
