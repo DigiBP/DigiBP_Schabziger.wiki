@@ -8,7 +8,7 @@ Our team has chosen the recruitment process for employees at Schabziger AG, beca
 
 To achieve this goal, an efficient recruitment process is necessary. The recruitment process must be both cost and time efficient, as the recruitment and training itself can be very costly and time consuming.
 
-## Use case scenario / process
+## Use case scenario
 
 After a new job position is created or an existing is getting reopened, HR as department has to do several tasks until a new employee will be hired. Starting at defining the job description together with the according departments the job offer will be provided on different job portals. After receiving job applications the process of selection starts. The screening of the application is used to pre check if the candidate fit several requirements. If the screening show up some potential candidates HR send them invitations for interviews. During the interview the candidate has to answer several questions according to the new position. After an evaluation whether the candidate is the right one, either rejection will be sent or HR will prepare the draft for a contract. After some negotiations the contract has to be approved by both sides otherwise additional negotiations are needed. As soon as both sides have singed the contract the onboarding starts.
 
