@@ -1,4 +1,8 @@
-Welcome to the Wiki of DigiBP_Schabziger! In the following the optimization of the recruitment process of the invented company Schabziger AG is demonstrated by means of a use case in the human resources area. This project was developed as part of the module "Digitization of Business Processes", a module of the Business Informatics course at the University of Applied Sciences Northwestern Switzerland (FHNW).
+Welcome to the Wiki of DigiBP_Schabziger! 
+
+![Schabziger AG Logo](https://github.com/DigiBP/DigiBP_Schabziger/blob/master/Schabziger%20Logo_Reize2.PNG)
+
+In the following the optimization of the recruitment process of the invented company Schabziger AG is demonstrated by means of a use case in the human resources area. This project was developed as part of the module "Digitization of Business Processes", a module of the Business Informatics course at the University of Applied Sciences Northwestern Switzerland (FHNW).
 
 ## Selected process
 
