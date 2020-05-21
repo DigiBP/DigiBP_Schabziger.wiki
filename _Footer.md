@@ -1,4 +1,4 @@
-_For any questions please do not hesitate to contact us - we are here for you._
+_For any questions please do not hesitate to contact us under schabziger@gmail.com! - we are here for you!_
 
 _Maximilian, Franck & Liliana Team Schabziger_
 
