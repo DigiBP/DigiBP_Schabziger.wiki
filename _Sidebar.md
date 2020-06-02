@@ -1,3 +1,0 @@
-[1. Receive application](https://github.com/DigiBP/DigiBP_Schabziger/wiki/4.-TO-BE-recruitment-process#1-receive-application)<br/>
-> [1.1 Sending application via Google Forms](https://github.com/DigiBP/DigiBP_Schabziger/wiki/4.-TO-BE-recruitment-process#11-sending-application-via-google-forms)<br/>
-> [1.2 Transferring applicant data to google sheets](https://github.com/DigiBP/DigiBP_Schabziger/wiki/4.-TO-BE-recruitment-process#12-transferring-applicant-data-to-google-sheets)<br/>
