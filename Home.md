@@ -19,7 +19,7 @@ After a new job position is created or an existing one is getting reopened, the 
 
 ## Problem description
 
-* In order to catch top candidates, Schabziger AG must hire quickly. How quickly? According to ERE Medis research, top candidates only remain available on the job market for 10 days. Schaziger AG, however, needs between 1 and 4 months to fill a new position. 
+* In order to catch top candidates, Schabziger AG must hire quickly. How quickly? According to ERE Medis research, top candidates only remain available on the job market for 10 days. Schabziger AG, however, needs between 1 and 4 months to fill a new position. 
 * A bad hire can cause a significant loss in revenue, productivity and cause problems with employee morale and client relations. 
 * Schabziger AG has not yet succeeded in simplifying and automating the current recruitment process to save time and money. 
 
